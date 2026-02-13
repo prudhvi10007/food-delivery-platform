@@ -1,0 +1,49 @@
+# Java
+*.class
+*.jar
+*.war
+*.nar
+*.ear
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Maven
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# Gradle
+.gradle/
+build/
+
+# Node / Angular
+node_modules/
+dist/
+tmp/
+.angular/
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+*.swp
+*.swo
+*~
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+*.log
+
+# Docker
+docker-compose.override.yml
